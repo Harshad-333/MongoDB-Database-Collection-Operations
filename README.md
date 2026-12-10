@@ -1,4 +1,4 @@
-# Q1 (B): MongoDB Database & Collection Operations (`studentdb`)
+#  MongoDB Database & Collection Operations (`studentdb`)
 
 ## Option 1: Run via Node.js
 1. Ensure MongoDB service is running locally on `mongodb://127.0.0.1:27017`
