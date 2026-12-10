@@ -1,0 +1,12 @@
+{
+  "name": "q1b-mongodb-studentdb",
+  "version": "1.0.0",
+  "description": "MongoDB studentdb database and student collection operations",
+  "main": "student_mongo.js",
+  "scripts": {
+    "start": "node student_mongo.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.3.0"
+  }
+}
